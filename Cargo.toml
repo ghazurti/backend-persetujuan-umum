@@ -1,0 +1,20 @@
+[package]
+name = "khanza-persetujuan-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4"
+actix-cors = "0.7"
+actix-multipart = "0.7"
+actix-files = "0.6"
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "fs"] }
+mysql = "25"
+chrono = { version = "0.4", features = ["serde"] }
+dotenv = "0.15"
+anyhow = "1"
+base64 = "0.22"

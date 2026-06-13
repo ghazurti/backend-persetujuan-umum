@@ -1,0 +1,17 @@
+services:
+  khanza-persetujuan-rust:
+    build: .
+    image: khanza-persetujuan-rust:latest
+    container_name: khanza-persetujuan-rust
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+    environment:
+      BIND_ADDR: "0.0.0.0:8080"
+      UPLOAD_DIR: "/data/upload"
+      DB_HOST: "172.17.10.4"
+      DB_USER: "root"
+      DB_PASS: ""
+      DB_NAME: "sik"
+    volumes:
+      - /opt/khanza-persetujuan/upload:/data/upload
